@@ -8,6 +8,7 @@
 
 - MCP URL: `https://mcp.fonciq.ca/v1/` (Streamable HTTP, OAuth)
 - Official MCP Registry: `ca.fonciq/fonciq`
+- Glama: https://glama.ai/mcp/connectors/ca.fonciq/fonciq
 - Documentation: https://mcp.fonciq.ca
 - Site: https://fonciq.ca/mcp
 - Tarifs / Pricing: https://fonciq.ca/tarifs
